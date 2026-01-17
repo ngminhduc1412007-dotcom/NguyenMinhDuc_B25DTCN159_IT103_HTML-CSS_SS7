@@ -1,0 +1,10 @@
+h1 {
+    background-color: #1eff29;
+    color: black;
+    text-align: center;
+}
+div {
+    border: 2px solid black;
+    width:auto;
+    height: 150px;
+}
